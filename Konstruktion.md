@@ -83,7 +83,7 @@ När de mekaniska darna är monterade och servomotorerna har kalibrerats, kan re
  <img src="https://github.com/EENX15-21-26/chase/blob/main/images/servoDriver.jpg" width="450">
 </p>
 
-Raspberry Pi:en och Arduinon fäst på roboten och kopplas samman med en USB sladd. För att se hur kommunikationen mellan enkortsdatorn och mikrontrollern konfigureras, läs [[här|ROS Nodes (WIP)]]. Buck convertern kopplas mellan batteriet och servo drivern. Tänk på att använda sladdar med tillräcklig AWG (tjocklek) för att minska spänningsfall. I projektet användes 12 AWG på sladdarna mellan batteriet, buck och servo driver. Till sist fästs batteriet och IMUn på roboten och konstruktionen är färdig!
+Raspberry Pi:en och Arduinon fäst på roboten och kopplas samman med en USB sladd. Buck convertern kopplas mellan batteriet och servo drivern. Tänk på att använda sladdar med tillräcklig AWG (tjocklek) för att minska spänningsfall. I projektet användes 12 AWG på sladdarna mellan batteriet, buck och servo driver. Till sist fästs batteriet och IMUn på roboten och konstruktionen är färdig!
 
 <p align="center">
  <img src="https://github.com/EENX15-21-26/chase/blob/main/images/sid.jpg" width="450">
