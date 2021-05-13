@@ -2,7 +2,7 @@
 För att underlätta vid framtida konstruktioner samt demonstrera tankegången under monteringen kommer tips och instruktioner för varje steg här att framföras.
 
 ### Montering Ben
-Det första steget i monteringen var att sätta samman ett ben, för att testa och sedan förbättra konstruktionen. Alla delar till benet skrevs ut i PETG plast enligt [CAD-modellen](https://github.com/EENX15-21-26/chase/blob/a83d24b74c46aaa89fbeac29613d155d3f1b5a50/CAD). För att motorerna ska passa bättre har "flärpen" skurits bort. Servoarmarna var även för tjocka för att rotera över muttrar m.m och slipades därför ned.
+Det första steget i monteringen var att sätta samman ett ben, för att testa och sedan förbättra konstruktionen. Alla delar till benet skrevs ut i PETG plast enligt [CAD-modellen](https://github.com/EENX15-21-26/chase/tree/main/CAD). För att motorerna ska passa bättre har "flärpen" skurits bort. Servoarmarna var även för tjocka för att rotera över muttrar m.m och slipades därför ned.
 
 <p align="center">
  <img src="https://github.com/EENX15-21-26/chase/blob/main/images/printed.jpg" width="290">
